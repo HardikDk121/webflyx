@@ -6,4 +6,6 @@
 - The Big Short
 - 12 Monkeys
   The Curious Case of Benjamin Button
-  Willow, Ron Howard, 1988
+  spice must flow
+  fear is a mind killer
+  Willow, Ron Howard,
